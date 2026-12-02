@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:14:19.877Z",
+  "generated_at": "2026-12-02T03:26:20.872Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7418,6 +7418,19 @@
       "path": "math/0940-from-ppo-to-grpo-dropping-the-value-model-and-moving-the-kl-penalty-into-the-loss",
       "first_solved_at": "2026-11-30T06:14:19.220Z",
       "last_pushed_at": "2026-11-30T06:14:19.220Z"
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-02T03:26:19.834Z",
+      "last_pushed_at": "2026-12-02T03:26:19.834Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
