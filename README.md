@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Calculus (9/9)
 
-**587** solved · 475 problems · 23 labs · 88 math · 1 intuition
+**588** solved · 475 problems · 23 labs · 89 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -595,6 +595,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The Graph Laplacian, Its Eigenvectors and Spectral Clustering](https://www.deep-ml.com/math-problems/189) | medium | 2026-10-05 | [solution](math/0189-the-graph-laplacian-its-eigenvectors-and-spectral-clustering) |
 | [The Kaplan-Meier Estimator and the Log-Rank Test](https://www.deep-ml.com/math-problems/99) | medium | 2026-09-27 | [solution](math/0099-the-kaplan-meier-estimator-and-the-log-rank-test) |
 | [The KL-Regularized Objective: Why the Best Policy Is rho Times e^(r/beta)](https://www.deep-ml.com/math-problems/598) | medium | 2026-11-15 | [solution](math/0598-the-kl-regularized-objective-why-the-best-policy-is-rho-times-e-r-beta) |
+| [Type I and Type II Error, Power, and the Uniform Null](https://www.deep-ml.com/math-problems/83) | medium | 2026-12-02 | [solution](math/0083-type-i-and-type-ii-error-power-and-the-uniform-null) |
 | [Vector Norms and Linear Independence](https://www.deep-ml.com/math-problems/8) | medium | 2026-09-20 | [solution](math/0008-vector-norms-and-linear-independence) |
 | [Why Learn the Residual: Degradation and the Identity Shortcut](https://www.deep-ml.com/math-problems/600) | medium | 2026-11-15 | [solution](math/0600-why-learn-the-residual-degradation-and-the-identity-shortcut) |
 | [Why Scale by sqrt(d_k)](https://www.deep-ml.com/math-problems/230) | medium | 2026-11-12 | [solution](math/0230-why-scale-by-sqrt-d-k) |

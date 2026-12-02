@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:14:34.942Z",
+  "generated_at": "2026-12-02T05:26:58.641Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7455,6 +7455,17 @@
       "path": "math/0091-lda-and-qda-derived-from-bayes-theorem",
       "first_solved_at": "2026-12-02T05:14:34.178Z",
       "last_pushed_at": "2026-12-02T05:14:34.178Z"
+    },
+    "math:83": {
+      "kind": "math",
+      "id": "83",
+      "title": "Type I and Type II Error, Power, and the Uniform Null",
+      "difficulty": "medium",
+      "category": "Statistical Inference",
+      "url": "https://www.deep-ml.com/math-problems/83",
+      "path": "math/0083-type-i-and-type-ii-error-power-and-the-uniform-null",
+      "first_solved_at": "2026-12-02T05:26:55.099Z",
+      "last_pushed_at": "2026-12-02T05:26:55.099Z"
     }
   }
 }
