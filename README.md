@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Calculus (9/9)
 
-**589** solved · 475 problems · 23 labs · 89 math · 2 intuition
+**590** solved · 475 problems · 23 labs · 89 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -616,6 +616,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-02 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-02 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 
