@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:48:50.489Z",
+  "generated_at": "2026-12-02T09:57:45.328Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7492,6 +7492,19 @@
       "last_pushed_at": "2026-12-02T05:48:48.609Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:873": {
+      "kind": "problem",
+      "id": "873",
+      "title": "Implement Adapter Bottleneck Layer for Transformer Fine-Tuning",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/873",
+      "path": "problems/0873-implement-adapter-bottleneck-layer-for-transformer-fine-tuning",
+      "first_solved_at": "2026-12-02T09:57:44.394Z",
+      "last_pushed_at": "2026-12-02T09:57:44.394Z",
+      "language": "python",
+      "lines": 24
     }
   }
 }

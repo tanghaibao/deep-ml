@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Calculus (9/9)
 
-**590** solved · 475 problems · 23 labs · 89 math · 3 intuition
+**591** solved · 476 problems · 23 labs · 89 math · 3 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -288,6 +288,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Hypergeometric Distribution PMF](https://www.deep-ml.com/problems/245) | medium | 2026-01-18 | [solution](problems/0245-hypergeometric-distribution-pmf) |
 | [Implement Adam Optimization Algorithm](https://www.deep-ml.com/problems/49) | medium | 2024-09-05 | [solution](problems/0049-implement-adam-optimization-algorithm) |
 | [Implement AdamW Optimizer Step](https://www.deep-ml.com/problems/169) | medium | 2025-10-12 | [solution](problems/0169-implement-adamw-optimizer-step) |
+| [Implement Adapter Bottleneck Layer for Transformer Fine-Tuning](https://www.deep-ml.com/problems/873) | medium | 2026-12-02 | [solution](problems/0873-implement-adapter-bottleneck-layer-for-transformer-fine-tuning) |
 | [Implement Batch Normalization for BCHW Input](https://www.deep-ml.com/problems/115) | medium | 2025-09-01 | [solution](problems/0115-implement-batch-normalization-for-bchw-input) |
 | [Implement Cosine Annealing with Warm Restarts](https://www.deep-ml.com/problems/392) | medium | 2026-02-16 | [solution](problems/0392-implement-cosine-annealing-with-warm-restarts) |
 | [Implement DBSCAN Clustering Algorithm](https://www.deep-ml.com/problems/259) | medium | 2026-01-30 | [solution](problems/0259-implement-dbscan-clustering-algorithm) |
