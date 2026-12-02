@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:03:01.186Z",
+  "generated_at": "2026-12-02T05:14:34.942Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7444,6 +7444,17 @@
       "last_pushed_at": "2026-12-02T05:03:00.142Z",
       "language": "python",
       "lines": 7
+    },
+    "math:91": {
+      "kind": "math",
+      "id": "91",
+      "title": "LDA and QDA Derived from Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Statistical Modeling",
+      "url": "https://www.deep-ml.com/math-problems/91",
+      "path": "math/0091-lda-and-qda-derived-from-bayes-theorem",
+      "first_solved_at": "2026-12-02T05:14:34.178Z",
+      "last_pushed_at": "2026-12-02T05:14:34.178Z"
     }
   }
 }
