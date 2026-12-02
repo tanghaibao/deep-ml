@@ -4,7 +4,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 **Completed:** Calculus (9/9)
 
-**585** solved · 475 problems · 23 labs · 87 math · 0 intuition
+**586** solved · 475 problems · 23 labs · 87 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -609,6 +609,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Maximum Likelihood and MAP](https://www.deep-ml.com/math-problems/26) | hard | 2026-09-20 | [solution](math/0026-maximum-likelihood-and-map) |
 | [Probabilistic Models](https://www.deep-ml.com/math-problems/29) | hard | 2026-09-25 | [solution](math/0029-probabilistic-models) |
 | [Properties of Estimators: Bias, Consistency, Efficiency](https://www.deep-ml.com/math-problems/74) | hard | 2026-09-27 | [solution](math/0074-properties-of-estimators-bias-consistency-efficiency) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
 
 ---
 

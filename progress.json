@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T03:26:20.872Z",
+  "generated_at": "2026-12-02T05:03:01.186Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7429,6 +7429,19 @@
       "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
       "first_solved_at": "2026-12-02T03:26:19.834Z",
       "last_pushed_at": "2026-12-02T03:26:19.834Z",
+      "language": "python",
+      "lines": 7
+    },
+    "intuition:walk-downhill": {
+      "kind": "intuition",
+      "id": "walk-downhill",
+      "title": "Walk downhill",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/walk-downhill",
+      "path": "intuition/walk-downhill-walk-downhill",
+      "first_solved_at": "2026-12-02T05:03:00.142Z",
+      "last_pushed_at": "2026-12-02T05:03:00.142Z",
       "language": "python",
       "lines": 7
     }
