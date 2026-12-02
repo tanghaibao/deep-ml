@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T05:26:58.641Z",
+  "generated_at": "2026-12-02T05:41:51.134Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7466,6 +7466,19 @@
       "path": "math/0083-type-i-and-type-ii-error-power-and-the-uniform-null",
       "first_solved_at": "2026-12-02T05:26:55.099Z",
       "last_pushed_at": "2026-12-02T05:26:55.099Z"
+    },
+    "intuition:who-to-listen-to": {
+      "kind": "intuition",
+      "id": "who-to-listen-to",
+      "title": "Who should “it” listen to?",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/who-to-listen-to",
+      "path": "intuition/who-to-listen-to-who-should-it-listen-to",
+      "first_solved_at": "2026-12-02T05:41:50.424Z",
+      "last_pushed_at": "2026-12-02T05:41:50.424Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
