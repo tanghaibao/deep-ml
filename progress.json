@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:34:18.342Z",
+  "generated_at": "2026-12-03T07:50:39.043Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7583,6 +7583,17 @@
       "last_pushed_at": "2026-12-03T05:34:17.687Z",
       "language": "python",
       "lines": 9
+    },
+    "math:294": {
+      "kind": "math",
+      "id": "294",
+      "title": "The Sparse Autoencoder Objective and the Sparsity Frontier",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/294",
+      "path": "math/0294-the-sparse-autoencoder-objective-and-the-sparsity-frontier",
+      "first_solved_at": "2026-12-03T07:50:37.318Z",
+      "last_pushed_at": "2026-12-03T07:50:37.318Z"
     }
   }
 }
