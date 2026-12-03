@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:02:29.511Z",
+  "generated_at": "2026-12-03T08:13:13.495Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7607,6 +7607,19 @@
       "last_pushed_at": "2026-12-03T08:00:36.040Z",
       "language": "python",
       "lines": 21
+    },
+    "problem:962": {
+      "kind": "problem",
+      "id": "962",
+      "title": "Compare Naive vs Stable Softmax for Attention Scores",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/962",
+      "path": "problems/0962-compare-naive-vs-stable-softmax-for-attention-scores",
+      "first_solved_at": "2026-12-03T08:13:09.703Z",
+      "last_pushed_at": "2026-12-03T08:13:09.703Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
