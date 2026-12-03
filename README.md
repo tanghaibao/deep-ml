@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**596** solved · 477 problems · 23 labs · 89 math · 7 intuition
+**597** solved · 477 problems · 23 labs · 89 math · 8 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -616,6 +616,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-02 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
