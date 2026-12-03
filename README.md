@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**593** solved · 476 problems · 23 labs · 89 math · 5 intuition
+**594** solved · 477 problems · 23 labs · 89 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -371,6 +371,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Latent Space Patchification for Diffusion Transformers](https://www.deep-ml.com/problems/420) | medium | 2026-02-28 | [solution](problems/0420-latent-space-patchification-for-diffusion-transformers) |
 | [Linear Regression - Power Grid Optimization](https://www.deep-ml.com/problems/92) | medium | 2025-01-19 | [solution](problems/0092-linear-regression-power-grid-optimization) |
 | [Log-Probability Ratio for Token Sequences](https://www.deep-ml.com/problems/489) | medium | 2026-11-15 | [solution](problems/0489-log-probability-ratio-for-token-sequences) |
+| [LoRA-Adapted Linear Projection with Task Switching](https://www.deep-ml.com/problems/870) | medium | 2026-12-03 | [solution](problems/0870-lora-adapted-linear-projection-with-task-switching) |
 | [LoRA: Low-Rank Adaptation Forward Pass](https://www.deep-ml.com/problems/222) | medium | 2026-01-18 | [solution](problems/0222-lora-low-rank-adaptation-forward-pass) |
 | [LU Decomposition of a Square Matrix](https://www.deep-ml.com/problems/333) | medium | 2026-01-25 | [solution](problems/0333-lu-decomposition-of-a-square-matrix) |
 | [Math Answer Verification with Equivalence Checking](https://www.deep-ml.com/problems/319) | medium | 2026-01-29 | [solution](problems/0319-math-answer-verification-with-equivalence-checking) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T02:01:10.994Z",
+  "generated_at": "2026-12-03T02:24:46.576Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7531,6 +7531,19 @@
       "last_pushed_at": "2026-12-03T02:01:10.082Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:870": {
+      "kind": "problem",
+      "id": "870",
+      "title": "LoRA-Adapted Linear Projection with Task Switching",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/870",
+      "path": "problems/0870-lora-adapted-linear-projection-with-task-switching",
+      "first_solved_at": "2026-12-03T02:24:45.664Z",
+      "last_pushed_at": "2026-12-03T02:24:45.664Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
