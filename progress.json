@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:01:55.807Z",
+  "generated_at": "2026-12-03T08:02:29.511Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -1859,7 +1859,7 @@
       "url": "https://www.deep-ml.com/problems/963",
       "path": "problems/0963-scale-attention-scores-by-sqrt-d-k",
       "first_solved_at": "2026-11-14T07:54:51.389Z",
-      "last_pushed_at": "2026-11-14T07:54:51.389Z",
+      "last_pushed_at": "2026-12-03T08:02:27.419Z",
       "language": "python",
       "lines": 21
     },
