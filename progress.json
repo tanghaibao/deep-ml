@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:00:39.836Z",
+  "generated_at": "2026-12-03T08:01:55.807Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -1846,7 +1846,7 @@
       "url": "https://www.deep-ml.com/problems/955",
       "path": "problems/0955-simple-self-attention-without-trainable-weights",
       "first_solved_at": "2026-11-14T07:47:00.969Z",
-      "last_pushed_at": "2026-11-14T07:47:00.969Z",
+      "last_pushed_at": "2026-12-03T08:01:53.905Z",
       "language": "python",
       "lines": 21
     },
