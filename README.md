@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**604** solved · 480 problems · 23 labs · 91 math · 10 intuition
+**605** solved · 480 problems · 23 labs · 91 math · 11 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -628,6 +628,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-03 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-06 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-02 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
