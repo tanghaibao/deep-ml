@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**602** solved · 480 problems · 23 labs · 91 math · 8 intuition
+**603** solved · 480 problems · 23 labs · 91 math · 9 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -623,6 +623,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
+| [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-06 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-02 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-03 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
