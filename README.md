@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**611** solved · 480 problems · 23 labs · 91 math · 17 intuition
+**612** solved · 480 problems · 23 labs · 91 math · 18 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -635,6 +635,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-20 | [solution](intuition/the-shadow-the-shadow) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-06 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-20 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-02 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-20 | [solution](intuition/yes-or-no-yes-or-no-chances) |
