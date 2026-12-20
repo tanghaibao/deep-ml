@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**608** solved · 480 problems · 23 labs · 91 math · 14 intuition
+**609** solved · 480 problems · 23 labs · 91 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -630,6 +630,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-03 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
+| [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-20 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-20 | [solution](intuition/the-shadow-the-shadow) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-06 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:57:32.554Z",
+  "generated_at": "2026-12-20T20:43:06.656Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7720,6 +7720,19 @@
       "path": "intuition/the-shadow-the-shadow",
       "first_solved_at": "2026-12-20T19:57:31.701Z",
       "last_pushed_at": "2026-12-20T19:57:31.701Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:scores-into-chances": {
+      "kind": "intuition",
+      "id": "scores-into-chances",
+      "title": "Scores into chances",
+      "difficulty": "easy",
+      "category": "Probabilities from scores",
+      "url": "https://www.deep-ml.com/intuition/scores-into-chances",
+      "path": "intuition/scores-into-chances-scores-into-chances",
+      "first_solved_at": "2026-12-20T20:43:05.983Z",
+      "last_pushed_at": "2026-12-20T20:43:05.983Z",
       "language": "python",
       "lines": 8
     }
