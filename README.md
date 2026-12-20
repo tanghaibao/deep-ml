@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**612** solved · 480 problems · 23 labs · 91 math · 18 intuition
+**613** solved · 480 problems · 23 labs · 91 math · 19 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -622,6 +622,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-20 | [solution](intuition/move-together-do-they-move-together) |
+| [Don’t redo the work](https://www.deep-ml.com/intuition/dont-redo-the-work) | easy | 2026-12-20 | [solution](intuition/dont-redo-the-work-don-t-redo-the-work) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-06 | [solution](intuition/how-sure-how-sure-is-the-average) |
