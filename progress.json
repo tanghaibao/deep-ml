@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:03:03.485Z",
+  "generated_at": "2026-12-23T18:23:04.883Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7904,6 +7904,17 @@
       "last_pushed_at": "2026-12-23T18:03:02.743Z",
       "language": "python",
       "lines": 5
+    },
+    "math:491": {
+      "kind": "math",
+      "id": "491",
+      "title": "Mercer's Theorem and Building Valid Kernels",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/491",
+      "path": "math/0491-mercer-s-theorem-and-building-valid-kernels",
+      "first_solved_at": "2026-12-23T18:23:04.155Z",
+      "last_pushed_at": "2026-12-23T18:23:04.155Z"
     }
   }
 }
