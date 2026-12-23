@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**625** solved · 480 problems · 23 labs · 94 math · 28 intuition
+**626** solved · 480 problems · 23 labs · 95 math · 28 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -548,6 +548,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Bradley-Terry Preference Model](https://www.deep-ml.com/math-problems/51) | medium | 2026-09-28 | [solution](math/0051-bradley-terry-preference-model) |
 | [Censoring and the Survival Function](https://www.deep-ml.com/math-problems/98) | medium | 2026-11-07 | [solution](math/0098-censoring-and-the-survival-function) |
 | [Chi-Square Tests: Goodness of Fit and Independence](https://www.deep-ml.com/math-problems/87) | medium | 2026-09-28 | [solution](math/0087-chi-square-tests-goodness-of-fit-and-independence) |
+| [CLIP: The Symmetric Cross-Entropy and Zero-Shot Classification](https://www.deep-ml.com/math-problems/511) | medium | 2026-12-23 | [solution](math/0511-clip-the-symmetric-cross-entropy-and-zero-shot-classification) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-09-20 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
 | [Common Distributions II: Normal, Poisson, Exponential](https://www.deep-ml.com/math-problems/22) | medium | 2026-09-20 | [solution](math/0022-common-distributions-ii-normal-poisson-exponential) |
 | [Condition Numbers: Why the Determinant Lies About Near-Singularity](https://www.deep-ml.com/math-problems/412) | medium | 2026-11-14 | [solution](math/0412-condition-numbers-why-the-determinant-lies-about-near-singularity) |

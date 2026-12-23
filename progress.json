@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:11:04.340Z",
+  "generated_at": "2026-12-23T23:33:40.947Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7937,6 +7937,17 @@
       "path": "math/0518-pca-when-d-n-the-gram-matrix-trick-and-the-svd-link",
       "first_solved_at": "2026-12-23T23:11:03.366Z",
       "last_pushed_at": "2026-12-23T23:11:03.366Z"
+    },
+    "math:511": {
+      "kind": "math",
+      "id": "511",
+      "title": "CLIP: The Symmetric Cross-Entropy and Zero-Shot Classification",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/511",
+      "path": "math/0511-clip-the-symmetric-cross-entropy-and-zero-shot-classification",
+      "first_solved_at": "2026-12-23T23:33:40.323Z",
+      "last_pushed_at": "2026-12-23T23:33:40.323Z"
     }
   }
 }
