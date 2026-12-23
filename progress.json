@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:23:04.883Z",
+  "generated_at": "2026-12-23T19:05:40.907Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7915,6 +7915,17 @@
       "path": "math/0491-mercer-s-theorem-and-building-valid-kernels",
       "first_solved_at": "2026-12-23T18:23:04.155Z",
       "last_pushed_at": "2026-12-23T18:23:04.155Z"
+    },
+    "math:517": {
+      "kind": "math",
+      "id": "517",
+      "title": "Reconstruction Error Equals the Discarded Eigenvalues, and Choosing L by Profile Likelihood",
+      "difficulty": "medium",
+      "category": "Probabilistic Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/517",
+      "path": "math/0517-reconstruction-error-equals-the-discarded-eigenvalues-and-choosing-l-by-profile-likelihood",
+      "first_solved_at": "2026-12-23T19:05:39.919Z",
+      "last_pushed_at": "2026-12-23T19:05:39.919Z"
     }
   }
 }

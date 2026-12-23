@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**623** solved · 480 problems · 23 labs · 92 math · 28 intuition
+**624** solved · 480 problems · 23 labs · 93 math · 28 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -585,6 +585,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [PCA via Covariance Eigendecomposition](https://www.deep-ml.com/math-problems/49) | medium | 2026-09-23 | [solution](math/0049-pca-via-covariance-eigendecomposition) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-09-20 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Pseudoinverse and Minimum-Norm Least Squares](https://www.deep-ml.com/math-problems/48) | medium | 2026-09-05 | [solution](math/0048-pseudoinverse-and-minimum-norm-least-squares) |
+| [Reconstruction Error Equals the Discarded Eigenvalues, and Choosing L by Profile Likelihood](https://www.deep-ml.com/math-problems/517) | medium | 2026-12-23 | [solution](math/0517-reconstruction-error-equals-the-discarded-eigenvalues-and-choosing-l-by-profile-likelihood) |
 | [Regularization and Generalization](https://www.deep-ml.com/math-problems/31) | medium | 2026-09-20 | [solution](math/0031-regularization-and-generalization) |
 | [RoPE: Why Rotating Queries and Keys Encodes Relative Position](https://www.deep-ml.com/math-problems/276) | medium | 2026-11-15 | [solution](math/0276-rope-why-rotating-queries-and-keys-encodes-relative-position) |
 | [Scaled Dot-Product Variance: Why Divide by the Square Root of d](https://www.deep-ml.com/math-problems/134) | medium | 2026-11-13 | [solution](math/0134-scaled-dot-product-variance-why-divide-by-the-square-root-of-d) |
