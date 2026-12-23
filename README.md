@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**624** solved · 480 problems · 23 labs · 93 math · 28 intuition
+**625** solved · 480 problems · 23 labs · 94 math · 28 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -583,6 +583,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-09-20 | [solution](math/0006-optimization-convexity-and-critical-points) |
 | [Orthogonality and Projections](https://www.deep-ml.com/math-problems/14) | medium | 2026-09-20 | [solution](math/0014-orthogonality-and-projections) |
 | [PCA via Covariance Eigendecomposition](https://www.deep-ml.com/math-problems/49) | medium | 2026-09-23 | [solution](math/0049-pca-via-covariance-eigendecomposition) |
+| [PCA When D > N: The Gram-Matrix Trick and the SVD Link](https://www.deep-ml.com/math-problems/518) | medium | 2026-12-23 | [solution](math/0518-pca-when-d-n-the-gram-matrix-trick-and-the-svd-link) |
 | [Positive Definite Matrices and Quadratic Forms](https://www.deep-ml.com/math-problems/50) | medium | 2026-09-20 | [solution](math/0050-positive-definite-matrices-and-quadratic-forms) |
 | [Pseudoinverse and Minimum-Norm Least Squares](https://www.deep-ml.com/math-problems/48) | medium | 2026-09-05 | [solution](math/0048-pseudoinverse-and-minimum-norm-least-squares) |
 | [Reconstruction Error Equals the Discarded Eigenvalues, and Choosing L by Profile Likelihood](https://www.deep-ml.com/math-problems/517) | medium | 2026-12-23 | [solution](math/0517-reconstruction-error-equals-the-discarded-eigenvalues-and-choosing-l-by-profile-likelihood) |
