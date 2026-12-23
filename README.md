@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**620** solved · 480 problems · 23 labs · 91 math · 26 intuition
+**621** solved · 480 problems · 23 labs · 91 math · 27 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -635,6 +635,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-23 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
+| [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-23 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
 | [Score every movie at once](https://www.deep-ml.com/intuition/score-every-movie) | easy | 2026-12-03 | [solution](intuition/score-every-movie-score-every-movie-at-once) |
 | [Scores into chances](https://www.deep-ml.com/intuition/scores-into-chances) | easy | 2026-12-20 | [solution](intuition/scores-into-chances-scores-into-chances) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-20 | [solution](intuition/best-direction-the-best-single-direction) |
