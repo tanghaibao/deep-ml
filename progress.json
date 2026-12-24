@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:33:40.947Z",
+  "generated_at": "2026-12-24T21:09:05.912Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7948,6 +7948,19 @@
       "path": "math/0511-clip-the-symmetric-cross-entropy-and-zero-shot-classification",
       "first_solved_at": "2026-12-23T23:33:40.323Z",
       "last_pushed_at": "2026-12-23T23:33:40.323Z"
+    },
+    "intuition:shared-interests": {
+      "kind": "intuition",
+      "id": "shared-interests",
+      "title": "Shared interests",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/shared-interests",
+      "path": "intuition/shared-interests-shared-interests",
+      "first_solved_at": "2026-12-24T21:09:05.231Z",
+      "last_pushed_at": "2026-12-24T21:09:05.231Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
