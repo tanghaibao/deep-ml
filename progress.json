@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:09:05.912Z",
+  "generated_at": "2026-12-24T21:38:02.076Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -7961,6 +7961,19 @@
       "last_pushed_at": "2026-12-24T21:09:05.231Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:is-it-luck": {
+      "kind": "intuition",
+      "id": "is-it-luck",
+      "title": "Is it luck?",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/is-it-luck",
+      "path": "intuition/is-it-luck-is-it-luck",
+      "first_solved_at": "2026-12-24T21:38:01.402Z",
+      "last_pushed_at": "2026-12-24T21:38:01.402Z",
+      "language": "python",
+      "lines": 15
     }
   }
 }

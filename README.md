@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**627** solved · 480 problems · 23 labs · 95 math · 29 intuition
+**628** solved · 480 problems · 23 labs · 95 math · 30 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -634,6 +634,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-06 | [solution](intuition/how-sure-how-sure-is-the-average) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-20 | [solution](intuition/invent-the-score-invent-the-score) |
+| [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-24 | [solution](intuition/is-it-luck-is-it-luck) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-22 | [solution](intuition/king-minus-man-king-man-woman) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-02 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-19 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
