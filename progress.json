@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:53:46.218Z",
+  "generated_at": "2026-12-26T17:55:25.077Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8026,6 +8026,19 @@
       "last_pushed_at": "2026-12-26T17:53:45.318Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:which-words-matter": {
+      "kind": "intuition",
+      "id": "which-words-matter",
+      "title": "Which words matter?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/which-words-matter",
+      "path": "intuition/which-words-matter-which-words-matter",
+      "first_solved_at": "2026-12-26T17:55:24.365Z",
+      "last_pushed_at": "2026-12-26T17:55:24.365Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
