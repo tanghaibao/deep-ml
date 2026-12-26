@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**635** solved · 480 problems · 23 labs · 95 math · 37 intuition
+**636** solved · 480 problems · 23 labs · 95 math · 38 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -639,6 +639,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-24 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-26 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [King − man + woman](https://www.deep-ml.com/intuition/king-minus-man) | easy | 2026-12-22 | [solution](intuition/king-minus-man-king-man-woman) |
+| [Leave room](https://www.deep-ml.com/intuition/leave-room) | easy | 2026-12-26 | [solution](intuition/leave-room-leave-room) |
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-02 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-19 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
