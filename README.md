@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**630** solved · 480 problems · 23 labs · 95 math · 32 intuition
+**631** solved · 480 problems · 23 labs · 95 math · 33 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -653,6 +653,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-23 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Two thermometers](https://www.deep-ml.com/intuition/two-thermometers) | easy | 2026-12-06 | [solution](intuition/two-thermometers-two-thermometers) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
+| [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-26 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-20 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-02 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
