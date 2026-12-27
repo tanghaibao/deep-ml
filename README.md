@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**646** solved · 480 problems · 23 labs · 95 math · 48 intuition
+**647** solved · 480 problems · 23 labs · 95 math · 49 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -672,6 +672,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-26 | [solution](intuition/which-words-matter-which-words-matter) |
 | [Who did better?](https://www.deep-ml.com/intuition/who-did-better) | easy | 2026-12-03 | [solution](intuition/who-did-better-who-did-better) |
 | [Who should “it” listen to?](https://www.deep-ml.com/intuition/who-to-listen-to) | easy | 2026-12-02 | [solution](intuition/who-to-listen-to-who-should-it-listen-to) |
+| [Why sums look like bells](https://www.deep-ml.com/intuition/why-sums-look-like-bells) | easy | 2026-12-27 | [solution](intuition/why-sums-look-like-bells-why-sums-look-like-bells) |
 | [Yes or no chances](https://www.deep-ml.com/intuition/yes-or-no) | easy | 2026-12-20 | [solution](intuition/yes-or-no-yes-or-no-chances) |
 
 ---
