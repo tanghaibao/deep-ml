@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:44:41.768Z",
+  "generated_at": "2026-12-27T23:56:57.416Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8221,6 +8221,19 @@
       "last_pushed_at": "2026-12-27T23:44:40.983Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:darts-at-a-square": {
+      "kind": "intuition",
+      "id": "darts-at-a-square",
+      "title": "Darts at a square",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/darts-at-a-square",
+      "path": "intuition/darts-at-a-square-darts-at-a-square",
+      "first_solved_at": "2026-12-27T23:56:56.733Z",
+      "last_pushed_at": "2026-12-27T23:56:56.733Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
