@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**640** solved · 480 problems · 23 labs · 95 math · 42 intuition
+**641** solved · 480 problems · 23 labs · 95 math · 43 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -639,6 +639,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How much does it stretch?](https://www.deep-ml.com/intuition/how-much-stretch) | easy | 2026-12-20 | [solution](intuition/how-much-stretch-how-much-does-it-stretch) |
 | [How spread out?](https://www.deep-ml.com/intuition/how-spread-out) | easy | 2026-12-03 | [solution](intuition/how-spread-out-how-spread-out) |
 | [How sure is the average?](https://www.deep-ml.com/intuition/how-sure) | easy | 2026-12-06 | [solution](intuition/how-sure-how-sure-is-the-average) |
+| [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-27 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-20 | [solution](intuition/invent-the-score-invent-the-score) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-24 | [solution](intuition/is-it-luck-is-it-luck) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-26 | [solution](intuition/fair-price-is-the-bet-worth-it) |
