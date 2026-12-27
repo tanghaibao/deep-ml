@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T00:12:45.493Z",
+  "generated_at": "2026-12-27T02:29:30.597Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8091,6 +8091,19 @@
       "last_pushed_at": "2026-12-27T00:12:44.743Z",
       "language": "python",
       "lines": 17
+    },
+    "intuition:how-many-tables-stay-empty": {
+      "kind": "intuition",
+      "id": "how-many-tables-stay-empty",
+      "title": "How many tables stay empty?",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/how-many-tables-stay-empty",
+      "path": "intuition/how-many-tables-stay-empty-how-many-tables-stay-empty",
+      "first_solved_at": "2026-12-27T02:29:29.934Z",
+      "last_pushed_at": "2026-12-27T02:29:29.934Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
