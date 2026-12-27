@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T03:17:56.842Z",
+  "generated_at": "2026-12-27T14:39:16.235Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8156,6 +8156,19 @@
       "last_pushed_at": "2026-12-27T03:17:56.165Z",
       "language": "python",
       "lines": 30
+    },
+    "intuition:collect-them-all": {
+      "kind": "intuition",
+      "id": "collect-them-all",
+      "title": "Collect them all",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/collect-them-all",
+      "path": "intuition/collect-them-all-collect-them-all",
+      "first_solved_at": "2026-12-27T14:39:15.592Z",
+      "last_pushed_at": "2026-12-27T14:39:15.592Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
