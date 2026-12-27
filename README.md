@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**641** solved · 480 problems · 23 labs · 95 math · 43 intuition
+**642** solved · 480 problems · 23 labs · 95 math · 44 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -648,6 +648,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Listen and collect](https://www.deep-ml.com/intuition/listen-and-collect) | easy | 2026-12-02 | [solution](intuition/listen-and-collect-listen-and-collect) |
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-19 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
+| [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-27 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-23 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
 | [Same birthday in the room](https://www.deep-ml.com/intuition/same-birthday) | easy | 2026-12-23 | [solution](intuition/same-birthday-same-birthday-in-the-room) |
