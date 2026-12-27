@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**645** solved · 480 problems · 23 labs · 95 math · 47 intuition
+**646** solved · 480 problems · 23 labs · 95 math · 48 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -658,6 +658,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-24 | [solution](intuition/shared-interests-shared-interests) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-27 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-20 | [solution](intuition/best-direction-the-best-single-direction) |
+| [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-27 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-20 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-20 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-26 | [solution](intuition/tenth-mention-the-tenth-mention) |
