@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T23:56:57.416Z",
+  "generated_at": "2026-12-28T00:01:58.721Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8234,6 +8234,19 @@
       "last_pushed_at": "2026-12-27T23:56:56.733Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:where-does-the-weather-settle": {
+      "kind": "intuition",
+      "id": "where-does-the-weather-settle",
+      "title": "Where does the weather settle?",
+      "difficulty": "easy",
+      "category": "Shapes of chance",
+      "url": "https://www.deep-ml.com/intuition/where-does-the-weather-settle",
+      "path": "intuition/where-does-the-weather-settle-where-does-the-weather-settle",
+      "first_solved_at": "2026-12-28T00:01:57.886Z",
+      "last_pushed_at": "2026-12-28T00:01:57.886Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
