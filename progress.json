@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:43:56.298Z",
+  "generated_at": "2026-12-28T19:45:49.403Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8351,6 +8351,19 @@
       "last_pushed_at": "2026-12-28T19:43:55.685Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:too-small-to-store": {
+      "kind": "intuition",
+      "id": "too-small-to-store",
+      "title": "Too small to store",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/too-small-to-store",
+      "path": "intuition/too-small-to-store-too-small-to-store",
+      "first_solved_at": "2026-12-28T19:45:48.743Z",
+      "last_pushed_at": "2026-12-28T19:45:48.743Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
