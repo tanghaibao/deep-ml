@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:38:19.509Z",
+  "generated_at": "2026-12-28T18:44:43.032Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8286,6 +8286,19 @@
       "last_pushed_at": "2026-12-28T18:38:18.702Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:two-for-two": {
+      "kind": "intuition",
+      "id": "two-for-two",
+      "title": "Two for two",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/two-for-two",
+      "path": "intuition/two-for-two-two-for-two",
+      "first_solved_at": "2026-12-28T18:44:42.343Z",
+      "last_pushed_at": "2026-12-28T18:44:42.343Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
