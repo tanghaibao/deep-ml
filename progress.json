@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T18:50:41.602Z",
+  "generated_at": "2026-12-28T19:00:38.925Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8312,6 +8312,19 @@
       "last_pushed_at": "2026-12-28T18:50:40.692Z",
       "language": "python",
       "lines": 9
+    },
+    "intuition:best-question": {
+      "kind": "intuition",
+      "id": "best-question",
+      "title": "Best question to ask",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/best-question",
+      "path": "intuition/best-question-best-question-to-ask",
+      "first_solved_at": "2026-12-28T19:00:37.815Z",
+      "last_pushed_at": "2026-12-28T19:00:37.815Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
