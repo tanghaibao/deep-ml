@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**658** solved · 480 problems · 23 labs · 95 math · 60 intuition
+**659** solved · 480 problems · 23 labs · 95 math · 61 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -636,6 +636,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-20 | [solution](intuition/move-together-do-they-move-together) |
 | [Don’t redo the work](https://www.deep-ml.com/intuition/dont-redo-the-work) | easy | 2026-12-20 | [solution](intuition/dont-redo-the-work-don-t-redo-the-work) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
+| [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-28 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-27 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-27 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-24 | [solution](intuition/how-many-typos-how-many-typos) |
