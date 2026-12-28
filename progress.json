@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:07:17.537Z",
+  "generated_at": "2026-12-28T05:26:42.016Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8260,6 +8260,19 @@
       "last_pushed_at": "2026-12-28T05:07:16.803Z",
       "language": "python",
       "lines": 6
+    },
+    "intuition:two-clues": {
+      "kind": "intuition",
+      "id": "two-clues",
+      "title": "Two clues",
+      "difficulty": "easy",
+      "category": "Chance and surprise",
+      "url": "https://www.deep-ml.com/intuition/two-clues",
+      "path": "intuition/two-clues-two-clues",
+      "first_solved_at": "2026-12-28T05:26:41.334Z",
+      "last_pushed_at": "2026-12-28T05:26:41.334Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
