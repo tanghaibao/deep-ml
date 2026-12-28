@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**662** solved · 480 problems · 23 labs · 95 math · 64 intuition
+**663** solved · 480 problems · 23 labs · 95 math · 65 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -671,6 +671,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-28 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-20 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-26 | [solution](intuition/tenth-mention-the-tenth-mention) |
+| [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-28 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-23 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-28 | [solution](intuition/too-small-to-store-too-small-to-store) |
 | [Twenty jelly beans](https://www.deep-ml.com/intuition/twenty-jelly-beans) | easy | 2026-12-28 | [solution](intuition/twenty-jelly-beans-twenty-jelly-beans) |
