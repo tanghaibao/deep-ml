@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**659** solved · 480 problems · 23 labs · 95 math · 61 intuition
+**660** solved · 480 problems · 23 labs · 95 math · 62 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -654,6 +654,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Listen to your friends](https://www.deep-ml.com/intuition/listen-to-your-friends) | easy | 2026-12-19 | [solution](intuition/listen-to-your-friends-listen-to-your-friends) |
 | [Match score](https://www.deep-ml.com/intuition/match-score) | easy | 2026-12-03 | [solution](intuition/match-score-match-score) |
 | [Merge the most common pair](https://www.deep-ml.com/intuition/merge-common-pair) | easy | 2026-12-27 | [solution](intuition/merge-common-pair-merge-the-most-common-pair) |
+| [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-28 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-28 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
 | [Roll a loaded die](https://www.deep-ml.com/intuition/roll-a-loaded-die) | easy | 2026-12-23 | [solution](intuition/roll-a-loaded-die-roll-a-loaded-die) |
