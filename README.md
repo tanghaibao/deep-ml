@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**651** solved · 480 problems · 23 labs · 95 math · 53 intuition
+**652** solved · 480 problems · 23 labs · 95 math · 54 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -671,6 +671,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Until the first six](https://www.deep-ml.com/intuition/until-the-first-six) | easy | 2026-12-27 | [solution](intuition/until-the-first-six-until-the-first-six) |
 | [Walk downhill](https://www.deep-ml.com/intuition/walk-downhill) | easy | 2026-12-02 | [solution](intuition/walk-downhill-walk-downhill) |
 | [Where does the weather settle?](https://www.deep-ml.com/intuition/where-does-the-weather-settle) | easy | 2026-12-28 | [solution](intuition/where-does-the-weather-settle-where-does-the-weather-settle) |
+| [Which coin did they flip?](https://www.deep-ml.com/intuition/which-coin-did-they-flip) | easy | 2026-12-28 | [solution](intuition/which-coin-did-they-flip-which-coin-did-they-flip) |
 | [Which fruit is it?](https://www.deep-ml.com/intuition/nearest-neighbour) | easy | 2026-12-26 | [solution](intuition/nearest-neighbour-which-fruit-is-it) |
 | [Which sum comes up most?](https://www.deep-ml.com/intuition/which-sum-comes-up-most) | easy | 2026-12-20 | [solution](intuition/which-sum-comes-up-most-which-sum-comes-up-most) |
 | [Which words matter?](https://www.deep-ml.com/intuition/which-words-matter) | easy | 2026-12-26 | [solution](intuition/which-words-matter-which-words-matter) |
