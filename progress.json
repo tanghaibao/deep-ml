@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:29:21.967Z",
+  "generated_at": "2026-12-29T15:52:59.411Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8468,6 +8468,19 @@
       "last_pushed_at": "2026-12-29T15:29:21.104Z",
       "language": "python",
       "lines": 13
+    },
+    "intuition:better-than-average": {
+      "kind": "intuition",
+      "id": "better-than-average",
+      "title": "Better than guessing the average?",
+      "difficulty": "easy",
+      "category": "Is it real?",
+      "url": "https://www.deep-ml.com/intuition/better-than-average",
+      "path": "intuition/better-than-average-better-than-guessing-the-average",
+      "first_solved_at": "2026-12-29T15:52:58.764Z",
+      "last_pushed_at": "2026-12-29T15:52:58.764Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
