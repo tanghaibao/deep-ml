@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**667** solved · 480 problems · 23 labs · 95 math · 69 intuition
+**668** solved · 480 problems · 23 labs · 95 math · 70 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -639,6 +639,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Don’t redo the work](https://www.deep-ml.com/intuition/dont-redo-the-work) | easy | 2026-12-20 | [solution](intuition/dont-redo-the-work-don-t-redo-the-work) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-29 | [solution](intuition/find-the-edges-find-the-edges) |
+| [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-29 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-28 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-28 | [solution](intuition/how-confused-how-confused-is-the-model) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-27 | [solution](intuition/how-many-heads-how-many-heads) |
