@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T21:56:45.813Z",
+  "generated_at": "2026-12-29T05:28:08.501Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8440,6 +8440,19 @@
       "path": "intuition/grading-its-own-homework-grading-its-own-homework",
       "first_solved_at": "2026-12-28T21:56:45.158Z",
       "last_pushed_at": "2026-12-28T21:56:45.158Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:find-the-edges": {
+      "kind": "intuition",
+      "id": "find-the-edges",
+      "title": "Find the edges",
+      "difficulty": "easy",
+      "category": "Computer vision",
+      "url": "https://www.deep-ml.com/intuition/find-the-edges",
+      "path": "intuition/find-the-edges-find-the-edges",
+      "first_solved_at": "2026-12-29T05:28:07.786Z",
+      "last_pushed_at": "2026-12-29T05:28:07.786Z",
       "language": "python",
       "lines": 10
     }
