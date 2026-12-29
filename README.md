@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**671** solved · 480 problems · 23 labs · 95 math · 73 intuition
+**672** solved · 480 problems · 23 labs · 95 math · 74 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -639,6 +639,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-20 | [solution](intuition/move-together-do-they-move-together) |
 | [Don’t redo the work](https://www.deep-ml.com/intuition/dont-redo-the-work) | easy | 2026-12-20 | [solution](intuition/dont-redo-the-work-don-t-redo-the-work) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
+| [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-29 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-29 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-29 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-28 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
