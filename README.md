@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**669** solved · 480 problems · 23 labs · 95 math · 71 intuition
+**670** solved · 480 problems · 23 labs · 95 math · 72 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -625,6 +625,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-29 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-28 | [solution](intuition/best-question-best-question-to-ask) |
 | [Better in every hospital](https://www.deep-ml.com/intuition/better-in-every-hospital) | easy | 2026-12-28 | [solution](intuition/better-in-every-hospital-better-in-every-hospital) |
 | [Better than guessing the average?](https://www.deep-ml.com/intuition/better-than-average) | easy | 2026-12-29 | [solution](intuition/better-than-average-better-than-guessing-the-average) |
