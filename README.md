@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**665** solved · 480 problems · 23 labs · 95 math · 67 intuition
+**666** solved · 480 problems · 23 labs · 95 math · 68 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -673,6 +673,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-28 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-20 | [solution](intuition/the-shadow-the-shadow) |
 | [The tenth mention](https://www.deep-ml.com/intuition/tenth-mention) | easy | 2026-12-26 | [solution](intuition/tenth-mention-the-tenth-mention) |
+| [The worst got better](https://www.deep-ml.com/intuition/the-worst-got-better) | easy | 2026-12-29 | [solution](intuition/the-worst-got-better-the-worst-got-better) |
 | [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-28 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 | [Too big for the computer](https://www.deep-ml.com/intuition/too-big-for-the-computer) | easy | 2026-12-23 | [solution](intuition/too-big-for-the-computer-too-big-for-the-computer) |
 | [Too small to store](https://www.deep-ml.com/intuition/too-small-to-store) | easy | 2026-12-28 | [solution](intuition/too-small-to-store-too-small-to-store) |
