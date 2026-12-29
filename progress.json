@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:05:01.290Z",
+  "generated_at": "2026-12-29T18:10:36.309Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8557,6 +8557,19 @@
       "path": "intuition/ask-a-hundred-judges-ask-25-bad-judges",
       "first_solved_at": "2026-12-29T18:05:00.543Z",
       "last_pushed_at": "2026-12-29T18:05:00.543Z",
+      "language": "python",
+      "lines": 8
+    },
+    "intuition:fix-the-last-ones-mistakes": {
+      "kind": "intuition",
+      "id": "fix-the-last-ones-mistakes",
+      "title": "Fix the last one’s mistakes",
+      "difficulty": "easy",
+      "category": "Classic machine learning",
+      "url": "https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes",
+      "path": "intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes",
+      "first_solved_at": "2026-12-29T18:10:35.599Z",
+      "last_pushed_at": "2026-12-29T18:10:35.599Z",
       "language": "python",
       "lines": 8
     }
