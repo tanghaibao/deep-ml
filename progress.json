@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:12:10.615Z",
+  "generated_at": "2026-12-30T03:20:34.966Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8585,6 +8585,19 @@
       "last_pushed_at": "2026-12-30T03:12:09.882Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:the-rare-class": {
+      "kind": "intuition",
+      "id": "the-rare-class",
+      "title": "The rare class gets ignored",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/the-rare-class",
+      "path": "intuition/the-rare-class-the-rare-class-gets-ignored",
+      "first_solved_at": "2026-12-30T03:20:34.170Z",
+      "last_pushed_at": "2026-12-30T03:20:34.170Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
