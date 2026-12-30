@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:13:30.922Z",
+  "generated_at": "2026-12-30T16:20:04.604Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8635,6 +8635,19 @@
       "path": "intuition/ball-keeps-rolling-the-ball-keeps-rolling",
       "first_solved_at": "2026-12-30T16:13:29.954Z",
       "last_pushed_at": "2026-12-30T16:13:29.954Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:reward-now-or-later": {
+      "kind": "intuition",
+      "id": "reward-now-or-later",
+      "title": "A reward now or later",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/reward-now-or-later",
+      "path": "intuition/reward-now-or-later-a-reward-now-or-later",
+      "first_solved_at": "2026-12-30T16:20:03.378Z",
+      "last_pushed_at": "2026-12-30T16:20:03.378Z",
       "language": "python",
       "lines": 10
     }
