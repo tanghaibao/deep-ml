@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**678** solved · 480 problems · 23 labs · 95 math · 80 intuition
+**679** solved · 480 problems · 23 labs · 95 math · 81 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -677,6 +677,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-30 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-30 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-27 | [solution](intuition/switch-or-stay-switch-or-stay) |
+| [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-30 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-20 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-27 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-20 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
