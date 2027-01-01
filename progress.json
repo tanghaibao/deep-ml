@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:10:48.336Z",
+  "generated_at": "2027-01-01T22:44:06.359Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8923,6 +8923,19 @@
       "last_pushed_at": "2027-01-01T22:10:47.704Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:send-it-to-the-right-expert": {
+      "kind": "intuition",
+      "id": "send-it-to-the-right-expert",
+      "title": "Send it to the right expert",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/send-it-to-the-right-expert",
+      "path": "intuition/send-it-to-the-right-expert-send-it-to-the-right-expert",
+      "first_solved_at": "2027-01-01T22:44:05.521Z",
+      "last_pushed_at": "2027-01-01T22:44:05.521Z",
+      "language": "python",
+      "lines": 25
     }
   }
 }
