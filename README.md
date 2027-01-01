@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**697** solved · 480 problems · 23 labs · 95 math · 99 intuition
+**698** solved · 480 problems · 23 labs · 95 math · 100 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -698,6 +698,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [The best single direction](https://www.deep-ml.com/intuition/best-direction) | easy | 2026-12-20 | [solution](intuition/best-direction-the-best-single-direction) |
 | [The bus you wait for](https://www.deep-ml.com/intuition/the-bus-you-wait-for) | easy | 2026-12-27 | [solution](intuition/the-bus-you-wait-for-the-bus-you-wait-for) |
 | [The direction that survives](https://www.deep-ml.com/intuition/direction-that-survives) | easy | 2026-12-20 | [solution](intuition/direction-that-survives-the-direction-that-survives) |
+| [The greedy trap](https://www.deep-ml.com/intuition/greedy-trap) | easy | 2027-01-01 | [solution](intuition/greedy-trap-the-greedy-trap) |
 | [The rare class gets ignored](https://www.deep-ml.com/intuition/the-rare-class) | easy | 2026-12-30 | [solution](intuition/the-rare-class-the-rare-class-gets-ignored) |
 | [The rare disease test](https://www.deep-ml.com/intuition/rare-disease-test) | easy | 2026-12-28 | [solution](intuition/rare-disease-test-the-rare-disease-test) |
 | [The shadow](https://www.deep-ml.com/intuition/the-shadow) | easy | 2026-12-20 | [solution](intuition/the-shadow-the-shadow) |
