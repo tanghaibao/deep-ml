@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**692** solved · 480 problems · 23 labs · 95 math · 94 intuition
+**693** solved · 480 problems · 23 labs · 95 math · 95 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -649,6 +649,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Grade a spam filter](https://www.deep-ml.com/intuition/grade-a-spam-filter) | easy | 2026-12-29 | [solution](intuition/grade-a-spam-filter-grade-a-spam-filter) |
 | [Grading its own homework](https://www.deep-ml.com/intuition/grading-its-own-homework) | easy | 2026-12-28 | [solution](intuition/grading-its-own-homework-grading-its-own-homework) |
 | [How confused is the model?](https://www.deep-ml.com/intuition/how-confused) | easy | 2026-12-28 | [solution](intuition/how-confused-how-confused-is-the-model) |
+| [How far can it see?](https://www.deep-ml.com/intuition/how-far-can-it-see) | easy | 2027-01-01 | [solution](intuition/how-far-can-it-see-how-far-can-it-see) |
 | [How many heads?](https://www.deep-ml.com/intuition/how-many-heads) | easy | 2026-12-27 | [solution](intuition/how-many-heads-how-many-heads) |
 | [How many tables stay empty?](https://www.deep-ml.com/intuition/how-many-tables-stay-empty) | easy | 2026-12-27 | [solution](intuition/how-many-tables-stay-empty-how-many-tables-stay-empty) |
 | [How many typos?](https://www.deep-ml.com/intuition/how-many-typos) | easy | 2026-12-24 | [solution](intuition/how-many-typos-how-many-typos) |

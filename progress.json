@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:42:13.540Z",
+  "generated_at": "2027-01-01T05:01:33.209Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8804,6 +8804,19 @@
       "path": "intuition/same-rule-everywhere-same-rule-everywhere",
       "first_solved_at": "2027-01-01T04:42:12.741Z",
       "last_pushed_at": "2027-01-01T04:42:12.741Z",
+      "language": "python",
+      "lines": 10
+    },
+    "intuition:how-far-can-it-see": {
+      "kind": "intuition",
+      "id": "how-far-can-it-see",
+      "title": "How far can it see?",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/how-far-can-it-see",
+      "path": "intuition/how-far-can-it-see-how-far-can-it-see",
+      "first_solved_at": "2027-01-01T05:01:32.573Z",
+      "last_pushed_at": "2027-01-01T05:01:32.573Z",
       "language": "python",
       "lines": 10
     }
