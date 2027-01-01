@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:07:47.875Z",
+  "generated_at": "2027-01-01T19:15:55.812Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8858,6 +8858,19 @@
       "last_pushed_at": "2027-01-01T19:07:47.115Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:softmax-on-the-go": {
+      "kind": "intuition",
+      "id": "softmax-on-the-go",
+      "title": "Softmax on the go",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/softmax-on-the-go",
+      "path": "intuition/softmax-on-the-go-softmax-on-the-go",
+      "first_solved_at": "2027-01-01T19:15:55.201Z",
+      "last_pushed_at": "2027-01-01T19:15:55.201Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }

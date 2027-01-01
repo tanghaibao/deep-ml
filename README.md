@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**696** solved · 480 problems · 23 labs · 95 math · 98 intuition
+**697** solved · 480 problems · 23 labs · 95 math · 99 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -691,6 +691,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Shared interests](https://www.deep-ml.com/intuition/shared-interests) | easy | 2026-12-24 | [solution](intuition/shared-interests-shared-interests) |
 | [Shrink toward zero](https://www.deep-ml.com/intuition/shrink-toward-zero) | easy | 2026-12-30 | [solution](intuition/shrink-toward-zero-shrink-toward-zero) |
 | [Smooth the noise](https://www.deep-ml.com/intuition/smooth-the-noise) | easy | 2026-12-30 | [solution](intuition/smooth-the-noise-smooth-the-noise) |
+| [Softmax on the go](https://www.deep-ml.com/intuition/softmax-on-the-go) | easy | 2027-01-01 | [solution](intuition/softmax-on-the-go-softmax-on-the-go) |
 | [Stacking straight lines](https://www.deep-ml.com/intuition/stacking-straight-lines) | easy | 2026-12-31 | [solution](intuition/stacking-straight-lines-stacking-straight-lines) |
 | [Switch or stay?](https://www.deep-ml.com/intuition/switch-or-stay) | easy | 2026-12-27 | [solution](intuition/switch-or-stay-switch-or-stay) |
 | [The ball keeps rolling](https://www.deep-ml.com/intuition/ball-keeps-rolling) | easy | 2026-12-30 | [solution](intuition/ball-keeps-rolling-the-ball-keeps-rolling) |
