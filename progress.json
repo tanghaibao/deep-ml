@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:01:33.209Z",
+  "generated_at": "2027-01-01T14:16:33.194Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8819,6 +8819,19 @@
       "last_pushed_at": "2027-01-01T05:01:32.573Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:dont-peek": {
+      "kind": "intuition",
+      "id": "dont-peek",
+      "title": "Don’t peek",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/dont-peek",
+      "path": "intuition/dont-peek-don-t-peek",
+      "first_solved_at": "2027-01-01T14:16:32.342Z",
+      "last_pushed_at": "2027-01-01T14:16:32.342Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**693** solved · 480 problems · 23 labs · 95 math · 95 intuition
+**694** solved · 480 problems · 23 labs · 95 math · 96 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -640,6 +640,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Darts at a square](https://www.deep-ml.com/intuition/darts-at-a-square) | easy | 2026-12-27 | [solution](intuition/darts-at-a-square-darts-at-a-square) |
 | [Do they move together?](https://www.deep-ml.com/intuition/move-together) | easy | 2026-12-20 | [solution](intuition/move-together-do-they-move-together) |
 | [Don’t depend on the neighbours](https://www.deep-ml.com/intuition/dont-depend-on-neighbours) | easy | 2026-12-31 | [solution](intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours) |
+| [Don’t peek](https://www.deep-ml.com/intuition/dont-peek) | easy | 2027-01-01 | [solution](intuition/dont-peek-don-t-peek) |
 | [Don’t redo the work](https://www.deep-ml.com/intuition/dont-redo-the-work) | easy | 2026-12-20 | [solution](intuition/dont-redo-the-work-don-t-redo-the-work) |
 | [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-31 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
