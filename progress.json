@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:16:33.194Z",
+  "generated_at": "2027-01-01T15:54:55.788Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8832,6 +8832,19 @@
       "last_pushed_at": "2027-01-01T14:16:32.342Z",
       "language": "python",
       "lines": 16
+    },
+    "intuition:word-order-matters": {
+      "kind": "intuition",
+      "id": "word-order-matters",
+      "title": "Word order matters",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/word-order-matters",
+      "path": "intuition/word-order-matters-word-order-matters",
+      "first_solved_at": "2027-01-01T15:54:55.141Z",
+      "last_pushed_at": "2027-01-01T15:54:55.141Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
