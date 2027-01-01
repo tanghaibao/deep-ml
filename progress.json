@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:41:38.339Z",
+  "generated_at": "2027-01-01T20:04:18.194Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8884,6 +8884,19 @@
       "last_pushed_at": "2027-01-01T19:41:37.723Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:find-your-twin": {
+      "kind": "intuition",
+      "id": "find-your-twin",
+      "title": "Find your twin",
+      "difficulty": "easy",
+      "category": "Attention and language models",
+      "url": "https://www.deep-ml.com/intuition/find-your-twin",
+      "path": "intuition/find-your-twin-find-your-twin",
+      "first_solved_at": "2027-01-01T20:04:17.531Z",
+      "last_pushed_at": "2027-01-01T20:04:17.531Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
