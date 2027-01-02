@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**704** solved · 480 problems · 23 labs · 95 math · 106 intuition
+**705** solved · 480 problems · 23 labs · 95 math · 107 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -628,6 +628,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [A reward now or later](https://www.deep-ml.com/intuition/reward-now-or-later) | easy | 2026-12-30 | [solution](intuition/reward-now-or-later-a-reward-now-or-later) |
 | [A small change to a big matrix](https://www.deep-ml.com/intuition/small-change-big-matrix) | easy | 2027-01-01 | [solution](intuition/small-change-big-matrix-a-small-change-to-a-big-matrix) |
 | [Ask 25 bad judges](https://www.deep-ml.com/intuition/ask-a-hundred-judges) | easy | 2026-12-29 | [solution](intuition/ask-a-hundred-judges-ask-25-bad-judges) |
+| [Ask the wrong crowd](https://www.deep-ml.com/intuition/ask-the-wrong-crowd) | easy | 2027-01-02 | [solution](intuition/ask-the-wrong-crowd-ask-the-wrong-crowd) |
 | [At least one right](https://www.deep-ml.com/intuition/at-least-one-right) | easy | 2026-12-29 | [solution](intuition/at-least-one-right-at-least-one-right) |
 | [Best question to ask](https://www.deep-ml.com/intuition/best-question) | easy | 2026-12-28 | [solution](intuition/best-question-best-question-to-ask) |
 | [Better in every hospital](https://www.deep-ml.com/intuition/better-in-every-hospital) | easy | 2026-12-28 | [solution](intuition/better-in-every-hospital-better-in-every-hospital) |
