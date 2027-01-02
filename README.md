@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**708** solved · 480 problems · 23 labs · 95 math · 110 intuition
+**709** solved · 480 problems · 23 labs · 95 math · 111 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -683,6 +683,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Never say never](https://www.deep-ml.com/intuition/never-say-never) | easy | 2026-12-28 | [solution](intuition/never-say-never-never-say-never) |
 | [Odd one out](https://www.deep-ml.com/intuition/odd-one-out) | easy | 2026-12-06 | [solution](intuition/odd-one-out-odd-one-out) |
 | [One bad batch](https://www.deep-ml.com/intuition/one-bad-batch) | easy | 2026-12-31 | [solution](intuition/one-bad-batch-one-bad-batch) |
+| [One outlier ruins it](https://www.deep-ml.com/intuition/one-outlier-ruins-it) | easy | 2027-01-02 | [solution](intuition/one-outlier-ruins-it-one-outlier-ruins-it) |
 | [One step size per direction](https://www.deep-ml.com/intuition/one-step-size-per-direction) | easy | 2026-12-30 | [solution](intuition/one-step-size-per-direction-one-step-size-per-direction) |
 | [Pick the sick one](https://www.deep-ml.com/intuition/pick-the-sick-one) | easy | 2026-12-29 | [solution](intuition/pick-the-sick-one-pick-the-sick-one) |
 | [Planning for the wrong world](https://www.deep-ml.com/intuition/wrong-world) | easy | 2026-12-28 | [solution](intuition/wrong-world-planning-for-the-wrong-world) |
