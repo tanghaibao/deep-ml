@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:42:00.886Z",
+  "generated_at": "2027-01-02T16:49:34.897Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -9040,6 +9040,19 @@
       "last_pushed_at": "2027-01-02T16:42:00.222Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:let-the-intern-draft": {
+      "kind": "intuition",
+      "id": "let-the-intern-draft",
+      "title": "Let the intern draft",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/let-the-intern-draft",
+      "path": "intuition/let-the-intern-draft-let-the-intern-draft",
+      "first_solved_at": "2027-01-02T16:49:34.212Z",
+      "last_pushed_at": "2027-01-02T16:49:34.212Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
