@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**707** solved · 480 problems · 23 labs · 95 math · 109 intuition
+**708** solved · 480 problems · 23 labs · 95 math · 110 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -668,6 +668,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-27 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
 | [Invent the score](https://www.deep-ml.com/intuition/invent-the-score) | easy | 2026-12-20 | [solution](intuition/invent-the-score-invent-the-score) |
 | [Is it luck?](https://www.deep-ml.com/intuition/is-it-luck) | easy | 2026-12-24 | [solution](intuition/is-it-luck-is-it-luck) |
+| [Is it the math or the memory?](https://www.deep-ml.com/intuition/math-or-memory) | easy | 2027-01-02 | [solution](intuition/math-or-memory-is-it-the-math-or-the-memory) |
 | [Is the bet worth it?](https://www.deep-ml.com/intuition/fair-price) | easy | 2026-12-26 | [solution](intuition/fair-price-is-the-bet-worth-it) |
 | [Keep the original](https://www.deep-ml.com/intuition/keep-the-original) | easy | 2026-12-31 | [solution](intuition/keep-the-original-keep-the-original) |
 | [Keep the signal alive](https://www.deep-ml.com/intuition/keep-the-signal-alive) | easy | 2026-12-31 | [solution](intuition/keep-the-signal-alive-keep-the-signal-alive) |

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T04:43:44.530Z",
+  "generated_at": "2027-01-02T05:00:52.546Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -9001,6 +9001,19 @@
       "last_pushed_at": "2027-01-02T04:43:43.792Z",
       "language": "python",
       "lines": 12
+    },
+    "intuition:math-or-memory": {
+      "kind": "intuition",
+      "id": "math-or-memory",
+      "title": "Is it the math or the memory?",
+      "difficulty": "easy",
+      "category": "Graphs, noise and speed",
+      "url": "https://www.deep-ml.com/intuition/math-or-memory",
+      "path": "intuition/math-or-memory-is-it-the-math-or-the-memory",
+      "first_solved_at": "2027-01-02T05:00:51.885Z",
+      "last_pushed_at": "2027-01-02T05:00:51.885Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
