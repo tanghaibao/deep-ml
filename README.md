@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**706** solved · 480 problems · 23 labs · 95 math · 108 intuition
+**707** solved · 480 problems · 23 labs · 95 math · 109 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -650,6 +650,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Every input meets every error](https://www.deep-ml.com/intuition/every-input-meets-every-error) | easy | 2026-12-31 | [solution](intuition/every-input-meets-every-error-every-input-meets-every-error) |
 | [Every user, every movie](https://www.deep-ml.com/intuition/every-user-every-movie) | easy | 2026-12-03 | [solution](intuition/every-user-every-movie-every-user-every-movie) |
 | [Everyone is far away](https://www.deep-ml.com/intuition/everyone-is-far-away) | easy | 2026-12-29 | [solution](intuition/everyone-is-far-away-everyone-is-far-away) |
+| [Fade to static](https://www.deep-ml.com/intuition/fade-to-static) | easy | 2027-01-02 | [solution](intuition/fade-to-static-fade-to-static) |
 | [Find the edges](https://www.deep-ml.com/intuition/find-the-edges) | easy | 2026-12-29 | [solution](intuition/find-the-edges-find-the-edges) |
 | [Find your twin](https://www.deep-ml.com/intuition/find-your-twin) | easy | 2027-01-01 | [solution](intuition/find-your-twin-find-your-twin) |
 | [Fix the last one’s mistakes](https://www.deep-ml.com/intuition/fix-the-last-ones-mistakes) | easy | 2026-12-29 | [solution](intuition/fix-the-last-ones-mistakes-fix-the-last-one-s-mistakes) |
