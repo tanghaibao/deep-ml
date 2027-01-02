@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T22:44:06.359Z",
+  "generated_at": "2027-01-02T00:50:41.231Z",
   "items": {
     "problem:8": {
       "kind": "problem",
@@ -8936,6 +8936,19 @@
       "last_pushed_at": "2027-01-01T22:44:05.521Z",
       "language": "python",
       "lines": 25
+    },
+    "intuition:dont-wait-for-the-end": {
+      "kind": "intuition",
+      "id": "dont-wait-for-the-end",
+      "title": "Don’t wait for the end",
+      "difficulty": "easy",
+      "category": "Learning from rewards",
+      "url": "https://www.deep-ml.com/intuition/dont-wait-for-the-end",
+      "path": "intuition/dont-wait-for-the-end-don-t-wait-for-the-end",
+      "first_solved_at": "2027-01-02T00:50:40.585Z",
+      "last_pushed_at": "2027-01-02T00:50:40.585Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
